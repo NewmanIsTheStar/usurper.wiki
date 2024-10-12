@@ -15,5 +15,5 @@ I went on a 3 week vacation during a drought.  3 days after I left, my city anno
 ![Screenshot from 2024-10-11 20-59-20](https://github.com/user-attachments/assets/657db318-895f-4927-b3e8-0c5b30dcd646)
 ![Screenshot from 2024-10-11 20-59-44](https://github.com/user-attachments/assets/c7082092-378c-491f-ae3e-b0967ed9591d)
 ![Screenshot from 2024-10-11 21-00-05](https://github.com/user-attachments/assets/263ecb19-dbe4-448c-b2b4-7303b0d4a669)
-![wifi_country_usa](https://github.com/user-attachments/assets/d0c9b9bf-5e40-4b7f-9369-8b4d665ab334)
+![Screenshot from 2024-10-11 20-59-29](https://github.com/user-attachments/assets/335cd6dd-7dac-4748-bcff-03bcd6d28fed)
 
