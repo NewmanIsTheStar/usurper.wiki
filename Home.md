@@ -10,7 +10,6 @@ I went on a 3 week vacation during a drought.  3 days after I left, my city anno
 ![Screenshot from 2024-10-11 20-58-22](https://github.com/user-attachments/assets/a4986e9a-444d-44ac-b636-efa271ae407d)
 ![Screenshot from 2024-10-11 20-58-34](https://github.com/user-attachments/assets/48e9677c-e916-4cb9-8bd0-cf24c50a7ed2)
 ![Screenshot from 2024-10-11 20-58-54](https://github.com/user-attachments/assets/c6d7c00b-e243-420e-bd42-f83de3440d6e)
-![Screenshot from 2024-10-11 20-58-54](https://github.com/user-attachments/assets/74cdbe53-b0cd-48b2-8f68-4edd3fdaa614)
 ![Screenshot from 2024-10-11 20-59-05](https://github.com/user-attachments/assets/f0be9ae3-dbbd-40fe-93ed-7b52ac35913b)
 ![Screenshot from 2024-10-11 20-59-20](https://github.com/user-attachments/assets/657db318-895f-4927-b3e8-0c5b30dcd646)
 ![Screenshot from 2024-10-11 20-59-44](https://github.com/user-attachments/assets/c7082092-378c-491f-ae3e-b0967ed9591d)
